@@ -1,4 +1,3 @@
-//bubble sort
 void bubbleSort(int array, int size) {
     int i, j;
     for (i = 0; i < size - 1; i++) {        //внешний цикл по проходам массива
@@ -11,3 +10,9 @@ void bubbleSort(int array, int size) {
         }
     }
 } 
+
+int main(){
+    int a[]={4, 2};
+    bubbleSort(a, 2);
+    return 0;
+}
