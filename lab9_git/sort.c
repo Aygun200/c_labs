@@ -1,6 +1,7 @@
+//bubble sort
 void bubbleSort(int array, int size) {
     int i, j;
-    for (i = 0; i < size - 1; i++) {
+    for (i = 0; i < size - 1; i++) {        //внешний цикл по проходам массива
         for (j = 0; j < size - i - 1; j++) {
             if (array[j] > array[j + 1]) {
                 int temp = array[j];
